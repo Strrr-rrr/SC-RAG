@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SC-RAG · 面向低资源语言的检索增强推理系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="topbar">
+    <div class="brand">
+        <span class="logo">SC‑RAG</span>
+        <span class="subtitle">Search‑Calibrated Retrieval‑Augmented Generation · 低资源语言检索增强推理系统</span>
+    </div>
+</header>
+
+<main class="container">
+    <section class="panel query-panel">
+        <label for="question">Nhập câu hỏi bằng tiếng Việt（输入越南语事实类问题）</label>
+        <div class="input-row">
+            <input id="question" type="text" placeholder="Ví dụ: Thủ đô của Úc là gì?" autocomplete="off">
+            <button id="askBtn" class="btn primary">Gửi / 推理</button>
+        </div>
+        <div class="examples" id="examples"></div>
+    </section>
+
+    <section id="result" class="hidden">
+        <div class="panel answer-panel">
+            <div class="answer-head">
+                <h2>Câu trả lời cuối cùng（最终答案）</h2>
+                <span id="statusBadge" class="badge"></span>
+            </div>
+            <p id="finalAnswer" class="final-answer"></p>
+            <div class="meta-grid">
+                <div><span>金标答案</span><b id="goldAnswer"></b></div>
+                <div><span>原始候选</span><b id="candidateAnswer"></b></div>
+                <div><span>可信置信度</span><b id="confidence"></b></div>
+                <div><span>耗时</span><b id="latency"></b></div>
+            </div>
+        </div>
+
+        <div class="two-col">
+            <section class="panel">
+                <h3>Đường dẫn suy luận（推理路径 · 证据图）</h3>
+                <div id="pathView" class="path-view"></div>
+                <p id="pathMeta" class="note"></p>
+            </section>
+
+            <section class="panel">
+                <h3>Bằng chứng được truy xuất（检索证据）</h3>
+                <ul id="evidenceList" class="evidence-list"></ul>
+            </section>
+        </div>
+
+        <section class="panel">
+            <h3>Các giai đoạn của pipeline（推理流水线 · 问题‑方法‑验证）</h3>
+            <ol id="stageTimeline" class="timeline"></ol>
+        </section>
+
+        <div class="two-col">
+            <section class="panel">
+                <h3>Kiểm tra tính nhất quán（事实一致性校验）</h3>
+                <div id="verifyView" class="signal-grid"></div>
+            </section>
+            <section class="panel">
+                <h3>Dung hợp bằng chứng（D‑S 证据融合）</h3>
+                <div id="fusionView" class="signal-grid"></div>
+            </section>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    SC-RAG · 完全离线可运行 · 代码见 GitHub 仓库 · 教学演示系统
+</footer>
+
+<script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
