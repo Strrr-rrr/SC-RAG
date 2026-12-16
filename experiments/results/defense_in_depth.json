@@ -1,0 +1,58 @@
+{
+  "total_validation": 340,
+  "error_cases": 180,
+  "baseline_error_rate": 52.94,
+  "layer_detection": {
+    "rerank": {
+      "detected": 176,
+      "detection_rate": 97.78,
+      "miss_rate": 2.22
+    },
+    "path": {
+      "detected": 180,
+      "detection_rate": 100.0,
+      "miss_rate": 0.0
+    },
+    "verifier": {
+      "detected": 99,
+      "detection_rate": 55.0,
+      "miss_rate": 45.0
+    },
+    "fusion": {
+      "detected": 11,
+      "detection_rate": 6.11,
+      "miss_rate": 93.89
+    }
+  },
+  "combined_detected": 180,
+  "combined_detection_rate": 100.0,
+  "pairwise_overlap": {
+    "rerank+path": 176,
+    "rerank+verifier": 95,
+    "rerank+fusion": 10,
+    "path+verifier": 99,
+    "path+fusion": 11,
+    "verifier+fusion": 11
+  },
+  "ece": 0.0371,
+  "bin_detail": [
+    {
+      "range": "0.5-0.6",
+      "count": 1,
+      "accuracy": 1.0,
+      "confidence": 0.583
+    },
+    {
+      "range": "0.6-0.7",
+      "count": 3,
+      "accuracy": 1.0,
+      "confidence": 0.655
+    },
+    {
+      "range": "0.9-1.0",
+      "count": 336,
+      "accuracy": 1.0,
+      "confidence": 0.967
+    }
+  ]
+}
