@@ -1,0 +1,6764 @@
+{
+  "meta": {
+    "language": "Vietnamese",
+    "total": 500,
+    "train_size": 160,
+    "validation_size": 340,
+    "seed": 42,
+    "knowledge_docs": 40,
+    "noise_docs": 6
+  },
+  "train": [
+    {
+      "qid": "Q0165",
+      "fact_id": "F29",
+      "question": "Lục địa lớn nhất của thế giới tên là gì?",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0384",
+      "fact_id": "F10",
+      "question": "Tôi muốn biết thủ đô của Nigeria.",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0046",
+      "fact_id": "F12",
+      "question": "Nhật Bản có thủ đô là gì?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0157",
+      "fact_id": "F21",
+      "question": "Bạn có biết thủ đô của Nga là gì không?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0054",
+      "fact_id": "F20",
+      "question": "Thái Lan có thủ đô là gì?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0073",
+      "fact_id": "F05",
+      "question": "Cho hỏi thủ đô của Thổ Nhĩ Kỳ?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0316",
+      "fact_id": "F10",
+      "question": "Thủ đô của Nigeria được gọi là gì?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0210",
+      "fact_id": "F06",
+      "question": "Thụy Sĩ: thủ đô là gì?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0075",
+      "fact_id": "F07",
+      "question": "Cho hỏi thủ đô của Ấn Độ?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0334",
+      "fact_id": "F28",
+      "question": "Đâu là đại dương lớn nhất trên thế giới?",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0404",
+      "fact_id": "F30",
+      "question": "Quốc gia lớn nhất trên thế giới được gọi là gì?",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0416",
+      "fact_id": "F08",
+      "question": "Thủ đô của Myanmar chính là gì?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0093",
+      "fact_id": "F25",
+      "question": "Cho biết đỉnh núi cao nhất trên thế giới?",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0216",
+      "fact_id": "F12",
+      "question": "Nhật Bản: thủ đô là gì?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0480",
+      "fact_id": "F04",
+      "question": "Nhờ bạn giải đáp, thủ đô của Brazil?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0060",
+      "fact_id": "F26",
+      "question": "Trên thế giới, sông dài nhất là gì?",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0369",
+      "fact_id": "F29",
+      "question": "Tôi muốn biết lục địa lớn nhất trên thế giới.",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0164",
+      "fact_id": "F28",
+      "question": "Đại dương lớn nhất của thế giới tên là gì?",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0211",
+      "fact_id": "F07",
+      "question": "Ấn Độ: thủ đô là gì?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0252",
+      "fact_id": "F14",
+      "question": "Theo bạn, thủ đô của Trung Quốc là gì?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0444",
+      "fact_id": "F02",
+      "question": "Có thể cho tôi biết thủ đô của Hoa Kỳ không?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0321",
+      "fact_id": "F15",
+      "question": "Thủ đô của Việt Nam được gọi là gì?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0290",
+      "fact_id": "F18",
+      "question": "Xin hỏi, thủ đô của Vương quốc Anh là gì ạ?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0390",
+      "fact_id": "F16",
+      "question": "Tôi muốn biết thủ đô của Pháp.",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0008",
+      "fact_id": "F08",
+      "question": "Thủ đô của Myanmar là gì?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0463",
+      "fact_id": "F21",
+      "question": "Có thể cho tôi biết thủ đô của Nga không?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0250",
+      "fact_id": "F12",
+      "question": "Theo bạn, thủ đô của Nhật Bản là gì?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0229",
+      "fact_id": "F25",
+      "question": "Hãy cho tôi biết đỉnh núi cao nhất trên thế giới.",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0246",
+      "fact_id": "F08",
+      "question": "Theo bạn, thủ đô của Myanmar là gì?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0212",
+      "fact_id": "F08",
+      "question": "Myanmar: thủ đô là gì?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0130",
+      "fact_id": "F28",
+      "question": "Theo bạn, đại dương lớn nhất trên thế giới là gì?",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0163",
+      "fact_id": "F27",
+      "question": "Sa mạc nóng lớn nhất của thế giới tên là gì?",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0224",
+      "fact_id": "F20",
+      "question": "Thái Lan: thủ đô là gì?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0042",
+      "fact_id": "F08",
+      "question": "Myanmar có thủ đô là gì?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0279",
+      "fact_id": "F07",
+      "question": "Xin hỏi, thủ đô của Ấn Độ là gì ạ?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0022",
+      "fact_id": "F22",
+      "question": "Thủ đô của Ý là gì?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0435",
+      "fact_id": "F27",
+      "question": "Có thể nói cho tôi biết sa mạc nóng lớn nhất trên thế giới không?",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0069",
+      "fact_id": "F01",
+      "question": "Cho hỏi thủ đô của Úc?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0228",
+      "fact_id": "F24",
+      "question": "Indonesia: thủ đô là gì?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0152",
+      "fact_id": "F16",
+      "question": "Bạn có biết thủ đô của Pháp là gì không?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0370",
+      "fact_id": "F30",
+      "question": "Tôi muốn biết quốc gia lớn nhất trên thế giới.",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0218",
+      "fact_id": "F14",
+      "question": "Trung Quốc: thủ đô là gì?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0155",
+      "fact_id": "F19",
+      "question": "Bạn có biết thủ đô của Ai Cập là gì không?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0178",
+      "fact_id": "F08",
+      "question": "Hãy cho biết thủ đô của Myanmar.",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0398",
+      "fact_id": "F24",
+      "question": "Tôi muốn biết thủ đô của Indonesia.",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0140",
+      "fact_id": "F04",
+      "question": "Bạn có biết thủ đô của Brazil là gì không?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0142",
+      "fact_id": "F06",
+      "question": "Bạn có biết thủ đô của Thụy Sĩ là gì không?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0327",
+      "fact_id": "F21",
+      "question": "Thủ đô của Nga được gọi là gì?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0176",
+      "fact_id": "F06",
+      "question": "Hãy cho biết thủ đô của Thụy Sĩ.",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0171",
+      "fact_id": "F01",
+      "question": "Hãy cho biết thủ đô của Úc.",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0089",
+      "fact_id": "F21",
+      "question": "Cho hỏi thủ đô của Nga?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0097",
+      "fact_id": "F29",
+      "question": "Cho biết lục địa lớn nhất trên thế giới?",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0440",
+      "fact_id": "F32",
+      "question": "Có thể nói cho tôi biết rừng mưa lớn nhất trên thế giới không?",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0304",
+      "fact_id": "F32",
+      "question": "Trên thế giới thì rừng mưa lớn nhất là gì?",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0051",
+      "fact_id": "F17",
+      "question": "Đức có thủ đô là gì?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0200",
+      "fact_id": "F30",
+      "question": "Bạn có biết quốc gia lớn nhất trên thế giới là gì không?",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0298",
+      "fact_id": "F26",
+      "question": "Trên thế giới thì sông dài nhất là gì?",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0132",
+      "fact_id": "F30",
+      "question": "Theo bạn, quốc gia lớn nhất trên thế giới là gì?",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0121",
+      "fact_id": "F19",
+      "question": "Thủ đô của Ai Cập tên là gì?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0359",
+      "fact_id": "F19",
+      "question": "Đâu là thủ đô của Ai Cập?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0181",
+      "fact_id": "F11",
+      "question": "Hãy cho biết thủ đô của Nam Phi.",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0371",
+      "fact_id": "F31",
+      "question": "Tôi muốn biết hòn đảo lớn nhất trên thế giới.",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0038",
+      "fact_id": "F04",
+      "question": "Brazil có thủ đô là gì?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0161",
+      "fact_id": "F25",
+      "question": "Đỉnh núi cao nhất của thế giới tên là gì?",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0005",
+      "fact_id": "F05",
+      "question": "Thủ đô của Thổ Nhĩ Kỳ là gì?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0094",
+      "fact_id": "F26",
+      "question": "Cho biết sông dài nhất trên thế giới?",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0305",
+      "fact_id": "F33",
+      "question": "Trên thế giới thì hồ lớn nhất là gì?",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0189",
+      "fact_id": "F19",
+      "question": "Hãy cho biết thủ đô của Ai Cập.",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0375",
+      "fact_id": "F01",
+      "question": "Tôi muốn biết thủ đô của Úc.",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0454",
+      "fact_id": "F12",
+      "question": "Có thể cho tôi biết thủ đô của Nhật Bản không?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0095",
+      "fact_id": "F27",
+      "question": "Cho biết sa mạc nóng lớn nhất trên thế giới?",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0469",
+      "fact_id": "F27",
+      "question": "Nhờ bạn cho hay, sa mạc nóng lớn nhất trên thế giới?",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0293",
+      "fact_id": "F21",
+      "question": "Xin hỏi, thủ đô của Nga là gì ạ?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0341",
+      "fact_id": "F01",
+      "question": "Đâu là thủ đô của Úc?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0408",
+      "fact_id": "F34",
+      "question": "Điểm sâu nhất đại dương trên thế giới được gọi là gì?",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0409",
+      "fact_id": "F01",
+      "question": "Thủ đô của Úc chính là gì?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0188",
+      "fact_id": "F18",
+      "question": "Hãy cho biết thủ đô của Vương quốc Anh.",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0335",
+      "fact_id": "F29",
+      "question": "Đâu là lục địa lớn nhất trên thế giới?",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0214",
+      "fact_id": "F10",
+      "question": "Nigeria: thủ đô là gì?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0128",
+      "fact_id": "F26",
+      "question": "Theo bạn, sông dài nhất trên thế giới là gì?",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0012",
+      "fact_id": "F12",
+      "question": "Thủ đô của Nhật Bản là gì?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0007",
+      "fact_id": "F07",
+      "question": "Thủ đô của Ấn Độ là gì?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0443",
+      "fact_id": "F01",
+      "question": "Có thể cho tôi biết thủ đô của Úc không?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0247",
+      "fact_id": "F09",
+      "question": "Theo bạn, thủ đô của Kazakhstan là gì?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0397",
+      "fact_id": "F23",
+      "question": "Tôi muốn biết thủ đô của Tanzania.",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0426",
+      "fact_id": "F18",
+      "question": "Thủ đô của Vương quốc Anh chính là gì?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0346",
+      "fact_id": "F06",
+      "question": "Đâu là thủ đô của Thụy Sĩ?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0090",
+      "fact_id": "F22",
+      "question": "Cho hỏi thủ đô của Ý?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0427",
+      "fact_id": "F19",
+      "question": "Thủ đô của Ai Cập chính là gì?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0027",
+      "fact_id": "F27",
+      "question": "Sa mạc nóng lớn nhất trên thế giới là gì?",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0078",
+      "fact_id": "F10",
+      "question": "Cho hỏi thủ đô của Nigeria?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0185",
+      "fact_id": "F15",
+      "question": "Hãy cho biết thủ đô của Việt Nam.",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0263",
+      "fact_id": "F25",
+      "question": "Xin hỏi đỉnh núi cao nhất trên thế giới là gì ạ?",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0208",
+      "fact_id": "F04",
+      "question": "Brazil: thủ đô là gì?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0183",
+      "fact_id": "F13",
+      "question": "Hãy cho biết thủ đô của Hàn Quốc.",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0096",
+      "fact_id": "F28",
+      "question": "Cho biết đại dương lớn nhất trên thế giới?",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0101",
+      "fact_id": "F33",
+      "question": "Cho biết hồ lớn nhất trên thế giới?",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0420",
+      "fact_id": "F12",
+      "question": "Thủ đô của Nhật Bản chính là gì?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0395",
+      "fact_id": "F21",
+      "question": "Tôi muốn biết thủ đô của Nga.",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0156",
+      "fact_id": "F20",
+      "question": "Bạn có biết thủ đô của Thái Lan là gì không?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0231",
+      "fact_id": "F27",
+      "question": "Hãy cho tôi biết sa mạc nóng lớn nhất trên thế giới.",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0363",
+      "fact_id": "F23",
+      "question": "Đâu là thủ đô của Tanzania?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0238",
+      "fact_id": "F34",
+      "question": "Hãy cho tôi biết điểm sâu nhất đại dương trên thế giới.",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0354",
+      "fact_id": "F14",
+      "question": "Đâu là thủ đô của Trung Quốc?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0086",
+      "fact_id": "F18",
+      "question": "Cho hỏi thủ đô của Vương quốc Anh?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0324",
+      "fact_id": "F18",
+      "question": "Thủ đô của Vương quốc Anh được gọi là gì?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0172",
+      "fact_id": "F02",
+      "question": "Hãy cho biết thủ đô của Hoa Kỳ.",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0394",
+      "fact_id": "F20",
+      "question": "Tôi muốn biết thủ đô của Thái Lan.",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0154",
+      "fact_id": "F18",
+      "question": "Bạn có biết thủ đô của Vương quốc Anh là gì không?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0314",
+      "fact_id": "F08",
+      "question": "Thủ đô của Myanmar được gọi là gì?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0039",
+      "fact_id": "F05",
+      "question": "Thổ Nhĩ Kỳ có thủ đô là gì?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0393",
+      "fact_id": "F19",
+      "question": "Tôi muốn biết thủ đô của Ai Cập.",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0070",
+      "fact_id": "F02",
+      "question": "Cho hỏi thủ đô của Hoa Kỳ?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0107",
+      "fact_id": "F05",
+      "question": "Thủ đô của Thổ Nhĩ Kỳ tên là gì?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0349",
+      "fact_id": "F09",
+      "question": "Đâu là thủ đô của Kazakhstan?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0490",
+      "fact_id": "F14",
+      "question": "Nhờ bạn giải đáp, thủ đô của Trung Quốc?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0429",
+      "fact_id": "F21",
+      "question": "Thủ đô của Nga chính là gì?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0159",
+      "fact_id": "F23",
+      "question": "Bạn có biết thủ đô của Tanzania là gì không?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0032",
+      "fact_id": "F32",
+      "question": "Rừng mưa lớn nhất trên thế giới là gì?",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0245",
+      "fact_id": "F07",
+      "question": "Theo bạn, thủ đô của Ấn Độ là gì?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0009",
+      "fact_id": "F09",
+      "question": "Thủ đô của Kazakhstan là gì?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0268",
+      "fact_id": "F30",
+      "question": "Xin hỏi quốc gia lớn nhất trên thế giới là gì ạ?",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0486",
+      "fact_id": "F10",
+      "question": "Nhờ bạn giải đáp, thủ đô của Nigeria?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0234",
+      "fact_id": "F30",
+      "question": "Hãy cho tôi biết quốc gia lớn nhất trên thế giới.",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0262",
+      "fact_id": "F24",
+      "question": "Theo bạn, thủ đô của Indonesia là gì?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0402",
+      "fact_id": "F28",
+      "question": "Đại dương lớn nhất trên thế giới được gọi là gì?",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0292",
+      "fact_id": "F20",
+      "question": "Xin hỏi, thủ đô của Thái Lan là gì ạ?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0199",
+      "fact_id": "F29",
+      "question": "Bạn có biết lục địa lớn nhất trên thế giới là gì không?",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0133",
+      "fact_id": "F31",
+      "question": "Theo bạn, hòn đảo lớn nhất trên thế giới là gì?",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0325",
+      "fact_id": "F19",
+      "question": "Thủ đô của Ai Cập được gọi là gì?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0323",
+      "fact_id": "F17",
+      "question": "Thủ đô của Đức được gọi là gì?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0003",
+      "fact_id": "F03",
+      "question": "Thủ đô của Canada là gì?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0019",
+      "fact_id": "F19",
+      "question": "Thủ đô của Ai Cập là gì?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0489",
+      "fact_id": "F13",
+      "question": "Nhờ bạn giải đáp, thủ đô của Hàn Quốc?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0264",
+      "fact_id": "F26",
+      "question": "Xin hỏi sông dài nhất trên thế giới là gì ạ?",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0077",
+      "fact_id": "F09",
+      "question": "Cho hỏi thủ đô của Kazakhstan?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0254",
+      "fact_id": "F16",
+      "question": "Theo bạn, thủ đô của Pháp là gì?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0315",
+      "fact_id": "F09",
+      "question": "Thủ đô của Kazakhstan được gọi là gì?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0352",
+      "fact_id": "F12",
+      "question": "Đâu là thủ đô của Nhật Bản?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0472",
+      "fact_id": "F30",
+      "question": "Nhờ bạn cho hay, quốc gia lớn nhất trên thế giới?",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0144",
+      "fact_id": "F08",
+      "question": "Bạn có biết thủ đô của Myanmar là gì không?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0450",
+      "fact_id": "F08",
+      "question": "Có thể cho tôi biết thủ đô của Myanmar không?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0067",
+      "fact_id": "F33",
+      "question": "Trên thế giới, hồ lớn nhất là gì?",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0180",
+      "fact_id": "F10",
+      "question": "Hãy cho biết thủ đô của Nigeria.",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0134",
+      "fact_id": "F32",
+      "question": "Theo bạn, rừng mưa lớn nhất trên thế giới là gì?",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0145",
+      "fact_id": "F09",
+      "question": "Bạn có biết thủ đô của Kazakhstan là gì không?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0407",
+      "fact_id": "F33",
+      "question": "Hồ lớn nhất trên thế giới được gọi là gì?",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0281",
+      "fact_id": "F09",
+      "question": "Xin hỏi, thủ đô của Kazakhstan là gì ạ?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0270",
+      "fact_id": "F32",
+      "question": "Xin hỏi rừng mưa lớn nhất trên thế giới là gì ạ?",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0467",
+      "fact_id": "F25",
+      "question": "Nhờ bạn cho hay, đỉnh núi cao nhất trên thế giới?",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0209",
+      "fact_id": "F05",
+      "question": "Thổ Nhĩ Kỳ: thủ đô là gì?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0146",
+      "fact_id": "F10",
+      "question": "Bạn có biết thủ đô của Nigeria là gì không?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0433",
+      "fact_id": "F25",
+      "question": "Có thể nói cho tôi biết đỉnh núi cao nhất trên thế giới không?",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0278",
+      "fact_id": "F06",
+      "question": "Xin hỏi, thủ đô của Thụy Sĩ là gì ạ?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0342",
+      "fact_id": "F02",
+      "question": "Đâu là thủ đô của Hoa Kỳ?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0466",
+      "fact_id": "F24",
+      "question": "Có thể cho tôi biết thủ đô của Indonesia không?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0318",
+      "fact_id": "F12",
+      "question": "Thủ đô của Nhật Bản được gọi là gì?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0018",
+      "fact_id": "F18",
+      "question": "Thủ đô của Vương quốc Anh là gì?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0449",
+      "fact_id": "F07",
+      "question": "Có thể cho tôi biết thủ đô của Ấn Độ không?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0021",
+      "fact_id": "F21",
+      "question": "Thủ đô của Nga là gì?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "qid": "Q0131",
+      "fact_id": "F29",
+      "question": "Theo bạn, lục địa lớn nhất trên thế giới là gì?",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0239",
+      "fact_id": "F01",
+      "question": "Theo bạn, thủ đô của Úc là gì?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0297",
+      "fact_id": "F25",
+      "question": "Trên thế giới thì đỉnh núi cao nhất là gì?",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0287",
+      "fact_id": "F15",
+      "question": "Xin hỏi, thủ đô của Việt Nam là gì ạ?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0337",
+      "fact_id": "F31",
+      "question": "Đâu là hòn đảo lớn nhất trên thế giới?",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0301",
+      "fact_id": "F29",
+      "question": "Trên thế giới thì lục địa lớn nhất là gì?",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0150",
+      "fact_id": "F14",
+      "question": "Bạn có biết thủ đô của Trung Quốc là gì không?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0204",
+      "fact_id": "F34",
+      "question": "Bạn có biết điểm sâu nhất đại dương trên thế giới là gì không?",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0388",
+      "fact_id": "F14",
+      "question": "Tôi muốn biết thủ đô của Trung Quốc.",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0399",
+      "fact_id": "F25",
+      "question": "Đỉnh núi cao nhất trên thế giới được gọi là gì?",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0191",
+      "fact_id": "F21",
+      "question": "Hãy cho biết thủ đô của Nga.",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0202",
+      "fact_id": "F32",
+      "question": "Bạn có biết rừng mưa lớn nhất trên thế giới là gì không?",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0419",
+      "fact_id": "F11",
+      "question": "Thủ đô của Nam Phi chính là gì?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0015",
+      "fact_id": "F15",
+      "question": "Thủ đô của Việt Nam là gì?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0056",
+      "fact_id": "F22",
+      "question": "Ý có thủ đô là gì?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0076",
+      "fact_id": "F08",
+      "question": "Cho hỏi thủ đô của Myanmar?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0285",
+      "fact_id": "F13",
+      "question": "Xin hỏi, thủ đô của Hàn Quốc là gì ạ?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0040",
+      "fact_id": "F06",
+      "question": "Thụy Sĩ có thủ đô là gì?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0392",
+      "fact_id": "F18",
+      "question": "Tôi muốn biết thủ đô của Vương quốc Anh.",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0461",
+      "fact_id": "F19",
+      "question": "Có thể cho tôi biết thủ đô của Ai Cập không?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0258",
+      "fact_id": "F20",
+      "question": "Theo bạn, thủ đô của Thái Lan là gì?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0179",
+      "fact_id": "F09",
+      "question": "Hãy cho biết thủ đô của Kazakhstan.",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0213",
+      "fact_id": "F09",
+      "question": "Kazakhstan: thủ đô là gì?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0473",
+      "fact_id": "F31",
+      "question": "Nhờ bạn cho hay, hòn đảo lớn nhất trên thế giới?",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0421",
+      "fact_id": "F13",
+      "question": "Thủ đô của Hàn Quốc chính là gì?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0068",
+      "fact_id": "F34",
+      "question": "Trên thế giới, điểm sâu nhất đại dương là gì?",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0100",
+      "fact_id": "F32",
+      "question": "Cho biết rừng mưa lớn nhất trên thế giới?",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0477",
+      "fact_id": "F01",
+      "question": "Nhờ bạn giải đáp, thủ đô của Úc?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0098",
+      "fact_id": "F30",
+      "question": "Cho biết quốc gia lớn nhất trên thế giới?",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0197",
+      "fact_id": "F27",
+      "question": "Bạn có biết sa mạc nóng lớn nhất trên thế giới là gì không?",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0340",
+      "fact_id": "F34",
+      "question": "Đâu là điểm sâu nhất đại dương trên thế giới?",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0289",
+      "fact_id": "F17",
+      "question": "Xin hỏi, thủ đô của Đức là gì ạ?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0319",
+      "fact_id": "F13",
+      "question": "Thủ đô của Hàn Quốc được gọi là gì?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0458",
+      "fact_id": "F16",
+      "question": "Có thể cho tôi biết thủ đô của Pháp không?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0125",
+      "fact_id": "F23",
+      "question": "Thủ đô của Tanzania tên là gì?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0243",
+      "fact_id": "F05",
+      "question": "Theo bạn, thủ đô của Thổ Nhĩ Kỳ là gì?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0043",
+      "fact_id": "F09",
+      "question": "Kazakhstan có thủ đô là gì?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0061",
+      "fact_id": "F27",
+      "question": "Trên thế giới, sa mạc nóng lớn nhất là gì?",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0193",
+      "fact_id": "F23",
+      "question": "Hãy cho biết thủ đô của Tanzania.",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0423",
+      "fact_id": "F15",
+      "question": "Thủ đô của Việt Nam chính là gì?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0267",
+      "fact_id": "F29",
+      "question": "Xin hỏi lục địa lớn nhất trên thế giới là gì ạ?",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0255",
+      "fact_id": "F17",
+      "question": "Theo bạn, thủ đô của Đức là gì?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0385",
+      "fact_id": "F11",
+      "question": "Tôi muốn biết thủ đô của Nam Phi.",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0498",
+      "fact_id": "F22",
+      "question": "Nhờ bạn giải đáp, thủ đô của Ý?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0227",
+      "fact_id": "F23",
+      "question": "Tanzania: thủ đô là gì?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0496",
+      "fact_id": "F20",
+      "question": "Nhờ bạn giải đáp, thủ đô của Thái Lan?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0114",
+      "fact_id": "F12",
+      "question": "Thủ đô của Nhật Bản tên là gì?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0020",
+      "fact_id": "F20",
+      "question": "Thủ đô của Thái Lan là gì?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0219",
+      "fact_id": "F15",
+      "question": "Việt Nam: thủ đô là gì?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0119",
+      "fact_id": "F17",
+      "question": "Thủ đô của Đức tên là gì?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0365",
+      "fact_id": "F25",
+      "question": "Tôi muốn biết đỉnh núi cao nhất trên thế giới.",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0386",
+      "fact_id": "F12",
+      "question": "Tôi muốn biết thủ đô của Nhật Bản.",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0438",
+      "fact_id": "F30",
+      "question": "Có thể nói cho tôi biết quốc gia lớn nhất trên thế giới không?",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0294",
+      "fact_id": "F22",
+      "question": "Xin hỏi, thủ đô của Ý là gì ạ?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0494",
+      "fact_id": "F18",
+      "question": "Nhờ bạn giải đáp, thủ đô của Vương quốc Anh?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0379",
+      "fact_id": "F05",
+      "question": "Tôi muốn biết thủ đô của Thổ Nhĩ Kỳ.",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0242",
+      "fact_id": "F04",
+      "question": "Theo bạn, thủ đô của Brazil là gì?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0447",
+      "fact_id": "F05",
+      "question": "Có thể cho tôi biết thủ đô của Thổ Nhĩ Kỳ không?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0436",
+      "fact_id": "F28",
+      "question": "Có thể nói cho tôi biết đại dương lớn nhất trên thế giới không?",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0028",
+      "fact_id": "F28",
+      "question": "Đại dương lớn nhất trên thế giới là gì?",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0221",
+      "fact_id": "F17",
+      "question": "Đức: thủ đô là gì?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0470",
+      "fact_id": "F28",
+      "question": "Nhờ bạn cho hay, đại dương lớn nhất trên thế giới?",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0087",
+      "fact_id": "F19",
+      "question": "Cho hỏi thủ đô của Ai Cập?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0362",
+      "fact_id": "F22",
+      "question": "Đâu là thủ đô của Ý?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0104",
+      "fact_id": "F02",
+      "question": "Thủ đô của Hoa Kỳ tên là gì?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0482",
+      "fact_id": "F06",
+      "question": "Nhờ bạn giải đáp, thủ đô của Thụy Sĩ?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0026",
+      "fact_id": "F26",
+      "question": "Sông dài nhất trên thế giới là gì?",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0308",
+      "fact_id": "F02",
+      "question": "Thủ đô của Hoa Kỳ được gọi là gì?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0168",
+      "fact_id": "F32",
+      "question": "Rừng mưa lớn nhất của thế giới tên là gì?",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0451",
+      "fact_id": "F09",
+      "question": "Có thể cho tôi biết thủ đô của Kazakhstan không?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0476",
+      "fact_id": "F34",
+      "question": "Nhờ bạn cho hay, điểm sâu nhất đại dương trên thế giới?",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0411",
+      "fact_id": "F03",
+      "question": "Thủ đô của Canada chính là gì?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0222",
+      "fact_id": "F18",
+      "question": "Vương quốc Anh: thủ đô là gì?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0417",
+      "fact_id": "F09",
+      "question": "Thủ đô của Kazakhstan chính là gì?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0106",
+      "fact_id": "F04",
+      "question": "Thủ đô của Brazil tên là gì?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0372",
+      "fact_id": "F32",
+      "question": "Tôi muốn biết rừng mưa lớn nhất trên thế giới.",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0091",
+      "fact_id": "F23",
+      "question": "Cho hỏi thủ đô của Tanzania?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0453",
+      "fact_id": "F11",
+      "question": "Có thể cho tôi biết thủ đô của Nam Phi không?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0169",
+      "fact_id": "F33",
+      "question": "Hồ lớn nhất của thế giới tên là gì?",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0241",
+      "fact_id": "F03",
+      "question": "Theo bạn, thủ đô của Canada là gì?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0403",
+      "fact_id": "F29",
+      "question": "Lục địa lớn nhất trên thế giới được gọi là gì?",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0049",
+      "fact_id": "F15",
+      "question": "Việt Nam có thủ đô là gì?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0105",
+      "fact_id": "F03",
+      "question": "Thủ đô của Canada tên là gì?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0207",
+      "fact_id": "F03",
+      "question": "Canada: thủ đô là gì?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0248",
+      "fact_id": "F10",
+      "question": "Theo bạn, thủ đô của Nigeria là gì?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0201",
+      "fact_id": "F31",
+      "question": "Bạn có biết hòn đảo lớn nhất trên thế giới là gì không?",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0063",
+      "fact_id": "F29",
+      "question": "Trên thế giới, lục địa lớn nhất là gì?",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0478",
+      "fact_id": "F02",
+      "question": "Nhờ bạn giải đáp, thủ đô của Hoa Kỳ?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0148",
+      "fact_id": "F12",
+      "question": "Bạn có biết thủ đô của Nhật Bản là gì không?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0147",
+      "fact_id": "F11",
+      "question": "Bạn có biết thủ đô của Nam Phi là gì không?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0226",
+      "fact_id": "F22",
+      "question": "Ý: thủ đô là gì?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0422",
+      "fact_id": "F14",
+      "question": "Thủ đô của Trung Quốc chính là gì?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0485",
+      "fact_id": "F09",
+      "question": "Nhờ bạn giải đáp, thủ đô của Kazakhstan?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0492",
+      "fact_id": "F16",
+      "question": "Nhờ bạn giải đáp, thủ đô của Pháp?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0452",
+      "fact_id": "F10",
+      "question": "Có thể cho tôi biết thủ đô của Nigeria không?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0110",
+      "fact_id": "F08",
+      "question": "Thủ đô của Myanmar tên là gì?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0295",
+      "fact_id": "F23",
+      "question": "Xin hỏi, thủ đô của Tanzania là gì ạ?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0441",
+      "fact_id": "F33",
+      "question": "Có thể nói cho tôi biết hồ lớn nhất trên thế giới không?",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0122",
+      "fact_id": "F20",
+      "question": "Thủ đô của Thái Lan tên là gì?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0266",
+      "fact_id": "F28",
+      "question": "Xin hỏi đại dương lớn nhất trên thế giới là gì ạ?",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0170",
+      "fact_id": "F34",
+      "question": "Điểm sâu nhất đại dương của thế giới tên là gì?",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0382",
+      "fact_id": "F08",
+      "question": "Tôi muốn biết thủ đô của Myanmar.",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0035",
+      "fact_id": "F01",
+      "question": "Úc có thủ đô là gì?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0269",
+      "fact_id": "F31",
+      "question": "Xin hỏi hòn đảo lớn nhất trên thế giới là gì ạ?",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0031",
+      "fact_id": "F31",
+      "question": "Hòn đảo lớn nhất trên thế giới là gì?",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0401",
+      "fact_id": "F27",
+      "question": "Sa mạc nóng lớn nhất trên thế giới được gọi là gì?",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0462",
+      "fact_id": "F20",
+      "question": "Có thể cho tôi biết thủ đô của Thái Lan không?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0355",
+      "fact_id": "F15",
+      "question": "Đâu là thủ đô của Việt Nam?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0383",
+      "fact_id": "F09",
+      "question": "Tôi muốn biết thủ đô của Kazakhstan.",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0011",
+      "fact_id": "F11",
+      "question": "Thủ đô của Nam Phi là gì?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0174",
+      "fact_id": "F04",
+      "question": "Hãy cho biết thủ đô của Brazil.",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0343",
+      "fact_id": "F03",
+      "question": "Đâu là thủ đô của Canada?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0116",
+      "fact_id": "F14",
+      "question": "Thủ đô của Trung Quốc tên là gì?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0364",
+      "fact_id": "F24",
+      "question": "Đâu là thủ đô của Indonesia?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0062",
+      "fact_id": "F28",
+      "question": "Trên thế giới, đại dương lớn nhất là gì?",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0232",
+      "fact_id": "F28",
+      "question": "Hãy cho tôi biết đại dương lớn nhất trên thế giới.",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0265",
+      "fact_id": "F27",
+      "question": "Xin hỏi sa mạc nóng lớn nhất trên thế giới là gì ạ?",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0225",
+      "fact_id": "F21",
+      "question": "Nga: thủ đô là gì?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0313",
+      "fact_id": "F07",
+      "question": "Thủ đô của Ấn Độ được gọi là gì?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0357",
+      "fact_id": "F17",
+      "question": "Đâu là thủ đô của Đức?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0160",
+      "fact_id": "F24",
+      "question": "Bạn có biết thủ đô của Indonesia là gì không?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0103",
+      "fact_id": "F01",
+      "question": "Thủ đô của Úc tên là gì?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0311",
+      "fact_id": "F05",
+      "question": "Thủ đô của Thổ Nhĩ Kỳ được gọi là gì?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0373",
+      "fact_id": "F33",
+      "question": "Tôi muốn biết hồ lớn nhất trên thế giới.",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0345",
+      "fact_id": "F05",
+      "question": "Đâu là thủ đô của Thổ Nhĩ Kỳ?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0338",
+      "fact_id": "F32",
+      "question": "Đâu là rừng mưa lớn nhất trên thế giới?",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0366",
+      "fact_id": "F26",
+      "question": "Tôi muốn biết sông dài nhất trên thế giới.",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0085",
+      "fact_id": "F17",
+      "question": "Cho hỏi thủ đô của Đức?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0282",
+      "fact_id": "F10",
+      "question": "Xin hỏi, thủ đô của Nigeria là gì ạ?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0244",
+      "fact_id": "F06",
+      "question": "Theo bạn, thủ đô của Thụy Sĩ là gì?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0066",
+      "fact_id": "F32",
+      "question": "Trên thế giới, rừng mưa lớn nhất là gì?",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0065",
+      "fact_id": "F31",
+      "question": "Trên thế giới, hòn đảo lớn nhất là gì?",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0273",
+      "fact_id": "F01",
+      "question": "Xin hỏi, thủ đô của Úc là gì ạ?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0424",
+      "fact_id": "F16",
+      "question": "Thủ đô của Pháp chính là gì?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0249",
+      "fact_id": "F11",
+      "question": "Theo bạn, thủ đô của Nam Phi là gì?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0044",
+      "fact_id": "F10",
+      "question": "Nigeria có thủ đô là gì?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0418",
+      "fact_id": "F10",
+      "question": "Thủ đô của Nigeria chính là gì?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0376",
+      "fact_id": "F02",
+      "question": "Tôi muốn biết thủ đô của Hoa Kỳ.",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0124",
+      "fact_id": "F22",
+      "question": "Thủ đô của Ý tên là gì?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0030",
+      "fact_id": "F30",
+      "question": "Quốc gia lớn nhất trên thế giới là gì?",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0123",
+      "fact_id": "F21",
+      "question": "Thủ đô của Nga tên là gì?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0158",
+      "fact_id": "F22",
+      "question": "Bạn có biết thủ đô của Ý là gì không?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0356",
+      "fact_id": "F16",
+      "question": "Đâu là thủ đô của Pháp?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0331",
+      "fact_id": "F25",
+      "question": "Đâu là đỉnh núi cao nhất trên thế giới?",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0010",
+      "fact_id": "F10",
+      "question": "Thủ đô của Nigeria là gì?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0251",
+      "fact_id": "F13",
+      "question": "Theo bạn, thủ đô của Hàn Quốc là gì?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0166",
+      "fact_id": "F30",
+      "question": "Quốc gia lớn nhất của thế giới tên là gì?",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0307",
+      "fact_id": "F01",
+      "question": "Thủ đô của Úc được gọi là gì?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0001",
+      "fact_id": "F01",
+      "question": "Thủ đô của Úc là gì?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0272",
+      "fact_id": "F34",
+      "question": "Xin hỏi điểm sâu nhất đại dương trên thế giới là gì ạ?",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0277",
+      "fact_id": "F05",
+      "question": "Xin hỏi, thủ đô của Thổ Nhĩ Kỳ là gì ạ?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0083",
+      "fact_id": "F15",
+      "question": "Cho hỏi thủ đô của Việt Nam?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0192",
+      "fact_id": "F22",
+      "question": "Hãy cho biết thủ đô của Ý.",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0348",
+      "fact_id": "F08",
+      "question": "Đâu là thủ đô của Myanmar?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0474",
+      "fact_id": "F32",
+      "question": "Nhờ bạn cho hay, rừng mưa lớn nhất trên thế giới?",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0400",
+      "fact_id": "F26",
+      "question": "Sông dài nhất trên thế giới được gọi là gì?",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0320",
+      "fact_id": "F14",
+      "question": "Thủ đô của Trung Quốc được gọi là gì?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0153",
+      "fact_id": "F17",
+      "question": "Bạn có biết thủ đô của Đức là gì không?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0055",
+      "fact_id": "F21",
+      "question": "Nga có thủ đô là gì?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0260",
+      "fact_id": "F22",
+      "question": "Theo bạn, thủ đô của Ý là gì?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0092",
+      "fact_id": "F24",
+      "question": "Cho hỏi thủ đô của Indonesia?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0257",
+      "fact_id": "F19",
+      "question": "Theo bạn, thủ đô của Ai Cập là gì?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0431",
+      "fact_id": "F23",
+      "question": "Thủ đô của Tanzania chính là gì?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0002",
+      "fact_id": "F02",
+      "question": "Thủ đô của Hoa Kỳ là gì?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0460",
+      "fact_id": "F18",
+      "question": "Có thể cho tôi biết thủ đô của Vương quốc Anh không?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0081",
+      "fact_id": "F13",
+      "question": "Cho hỏi thủ đô của Hàn Quốc?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0223",
+      "fact_id": "F19",
+      "question": "Ai Cập: thủ đô là gì?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0432",
+      "fact_id": "F24",
+      "question": "Thủ đô của Indonesia chính là gì?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0499",
+      "fact_id": "F23",
+      "question": "Nhờ bạn giải đáp, thủ đô của Tanzania?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0456",
+      "fact_id": "F14",
+      "question": "Có thể cho tôi biết thủ đô của Trung Quốc không?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0329",
+      "fact_id": "F23",
+      "question": "Thủ đô của Tanzania được gọi là gì?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0405",
+      "fact_id": "F31",
+      "question": "Hòn đảo lớn nhất trên thế giới được gọi là gì?",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0437",
+      "fact_id": "F29",
+      "question": "Có thể nói cho tôi biết lục địa lớn nhất trên thế giới không?",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0059",
+      "fact_id": "F25",
+      "question": "Trên thế giới, đỉnh núi cao nhất là gì?",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0006",
+      "fact_id": "F06",
+      "question": "Thủ đô của Thụy Sĩ là gì?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0284",
+      "fact_id": "F12",
+      "question": "Xin hỏi, thủ đô của Nhật Bản là gì ạ?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0129",
+      "fact_id": "F27",
+      "question": "Theo bạn, sa mạc nóng lớn nhất trên thế giới là gì?",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0271",
+      "fact_id": "F33",
+      "question": "Xin hỏi hồ lớn nhất trên thế giới là gì ạ?",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0240",
+      "fact_id": "F02",
+      "question": "Theo bạn, thủ đô của Hoa Kỳ là gì?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0406",
+      "fact_id": "F32",
+      "question": "Rừng mưa lớn nhất trên thế giới được gọi là gì?",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0196",
+      "fact_id": "F26",
+      "question": "Bạn có biết sông dài nhất trên thế giới là gì không?",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0198",
+      "fact_id": "F28",
+      "question": "Bạn có biết đại dương lớn nhất trên thế giới là gì không?",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0033",
+      "fact_id": "F33",
+      "question": "Hồ lớn nhất trên thế giới là gì?",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0306",
+      "fact_id": "F34",
+      "question": "Trên thế giới thì điểm sâu nhất đại dương là gì?",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0488",
+      "fact_id": "F12",
+      "question": "Nhờ bạn giải đáp, thủ đô của Nhật Bản?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0459",
+      "fact_id": "F17",
+      "question": "Có thể cho tôi biết thủ đô của Đức không?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0430",
+      "fact_id": "F22",
+      "question": "Thủ đô của Ý chính là gì?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0079",
+      "fact_id": "F11",
+      "question": "Cho hỏi thủ đô của Nam Phi?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0057",
+      "fact_id": "F23",
+      "question": "Tanzania có thủ đô là gì?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0025",
+      "fact_id": "F25",
+      "question": "Đỉnh núi cao nhất trên thế giới là gì?",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0047",
+      "fact_id": "F13",
+      "question": "Hàn Quốc có thủ đô là gì?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0253",
+      "fact_id": "F15",
+      "question": "Theo bạn, thủ đô của Việt Nam là gì?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0261",
+      "fact_id": "F23",
+      "question": "Theo bạn, thủ đô của Tanzania là gì?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0071",
+      "fact_id": "F03",
+      "question": "Cho hỏi thủ đô của Canada?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0387",
+      "fact_id": "F13",
+      "question": "Tôi muốn biết thủ đô của Hàn Quốc.",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0428",
+      "fact_id": "F20",
+      "question": "Thủ đô của Thái Lan chính là gì?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0205",
+      "fact_id": "F01",
+      "question": "Úc: thủ đô là gì?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0299",
+      "fact_id": "F27",
+      "question": "Trên thế giới thì sa mạc nóng lớn nhất là gì?",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0220",
+      "fact_id": "F16",
+      "question": "Pháp: thủ đô là gì?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0300",
+      "fact_id": "F28",
+      "question": "Trên thế giới thì đại dương lớn nhất là gì?",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0135",
+      "fact_id": "F33",
+      "question": "Theo bạn, hồ lớn nhất trên thế giới là gì?",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0276",
+      "fact_id": "F04",
+      "question": "Xin hỏi, thủ đô của Brazil là gì ạ?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0475",
+      "fact_id": "F33",
+      "question": "Nhờ bạn cho hay, hồ lớn nhất trên thế giới?",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0127",
+      "fact_id": "F25",
+      "question": "Theo bạn, đỉnh núi cao nhất trên thế giới là gì?",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0493",
+      "fact_id": "F17",
+      "question": "Nhờ bạn giải đáp, thủ đô của Đức?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0442",
+      "fact_id": "F34",
+      "question": "Có thể nói cho tôi biết điểm sâu nhất đại dương trên thế giới không?",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0074",
+      "fact_id": "F06",
+      "question": "Cho hỏi thủ đô của Thụy Sĩ?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0235",
+      "fact_id": "F31",
+      "question": "Hãy cho tôi biết hòn đảo lớn nhất trên thế giới.",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0330",
+      "fact_id": "F24",
+      "question": "Thủ đô của Indonesia được gọi là gì?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0203",
+      "fact_id": "F33",
+      "question": "Bạn có biết hồ lớn nhất trên thế giới là gì không?",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0256",
+      "fact_id": "F18",
+      "question": "Theo bạn, thủ đô của Vương quốc Anh là gì?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0336",
+      "fact_id": "F30",
+      "question": "Đâu là quốc gia lớn nhất trên thế giới?",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0377",
+      "fact_id": "F03",
+      "question": "Tôi muốn biết thủ đô của Canada.",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0381",
+      "fact_id": "F07",
+      "question": "Tôi muốn biết thủ đô của Ấn Độ.",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0368",
+      "fact_id": "F28",
+      "question": "Tôi muốn biết đại dương lớn nhất trên thế giới.",
+      "gold_answer": "Thái Bình Dương",
+      "gold_doc": "F28",
+      "subject_vi": "Thế giới",
+      "relation": "largest_ocean",
+      "distractors": [
+        "Đại Tây Dương",
+        "Ấn Độ Dương",
+        "Bắc Băng Dương"
+      ]
+    },
+    {
+      "qid": "Q0291",
+      "fact_id": "F19",
+      "question": "Xin hỏi, thủ đô của Ai Cập là gì ạ?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0109",
+      "fact_id": "F07",
+      "question": "Thủ đô của Ấn Độ tên là gì?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0034",
+      "fact_id": "F34",
+      "question": "Điểm sâu nhất đại dương trên thế giới là gì?",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0138",
+      "fact_id": "F02",
+      "question": "Bạn có biết thủ đô của Hoa Kỳ là gì không?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0206",
+      "fact_id": "F02",
+      "question": "Hoa Kỳ: thủ đô là gì?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0162",
+      "fact_id": "F26",
+      "question": "Sông dài nhất của thế giới tên là gì?",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0483",
+      "fact_id": "F07",
+      "question": "Nhờ bạn giải đáp, thủ đô của Ấn Độ?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0118",
+      "fact_id": "F16",
+      "question": "Thủ đô của Pháp tên là gì?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0029",
+      "fact_id": "F29",
+      "question": "Lục địa lớn nhất trên thế giới là gì?",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0167",
+      "fact_id": "F31",
+      "question": "Hòn đảo lớn nhất của thế giới tên là gì?",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0351",
+      "fact_id": "F11",
+      "question": "Đâu là thủ đô của Nam Phi?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0468",
+      "fact_id": "F26",
+      "question": "Nhờ bạn cho hay, sông dài nhất trên thế giới?",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0286",
+      "fact_id": "F14",
+      "question": "Xin hỏi, thủ đô của Trung Quốc là gì ạ?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0353",
+      "fact_id": "F13",
+      "question": "Đâu là thủ đô của Hàn Quốc?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0500",
+      "fact_id": "F24",
+      "question": "Nhờ bạn giải đáp, thủ đô của Indonesia?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0139",
+      "fact_id": "F03",
+      "question": "Bạn có biết thủ đô của Canada là gì không?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0464",
+      "fact_id": "F22",
+      "question": "Có thể cho tôi biết thủ đô của Ý không?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0237",
+      "fact_id": "F33",
+      "question": "Hãy cho tôi biết hồ lớn nhất trên thế giới.",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0410",
+      "fact_id": "F02",
+      "question": "Thủ đô của Hoa Kỳ chính là gì?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0495",
+      "fact_id": "F19",
+      "question": "Nhờ bạn giải đáp, thủ đô của Ai Cập?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0439",
+      "fact_id": "F31",
+      "question": "Có thể nói cho tôi biết hòn đảo lớn nhất trên thế giới không?",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0274",
+      "fact_id": "F02",
+      "question": "Xin hỏi, thủ đô của Hoa Kỳ là gì ạ?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0088",
+      "fact_id": "F20",
+      "question": "Cho hỏi thủ đô của Thái Lan?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0412",
+      "fact_id": "F04",
+      "question": "Thủ đô của Brazil chính là gì?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0312",
+      "fact_id": "F06",
+      "question": "Thủ đô của Thụy Sĩ được gọi là gì?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0037",
+      "fact_id": "F03",
+      "question": "Canada có thủ đô là gì?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0332",
+      "fact_id": "F26",
+      "question": "Đâu là sông dài nhất trên thế giới?",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0350",
+      "fact_id": "F10",
+      "question": "Đâu là thủ đô của Nigeria?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0471",
+      "fact_id": "F29",
+      "question": "Nhờ bạn cho hay, lục địa lớn nhất trên thế giới?",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0137",
+      "fact_id": "F01",
+      "question": "Bạn có biết thủ đô của Úc là gì không?",
+      "gold_answer": "Canberra",
+      "gold_doc": "F01",
+      "subject_vi": "Úc",
+      "relation": "capital",
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane"
+      ]
+    },
+    {
+      "qid": "Q0344",
+      "fact_id": "F04",
+      "question": "Đâu là thủ đô của Brazil?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0108",
+      "fact_id": "F06",
+      "question": "Thủ đô của Thụy Sĩ tên là gì?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0182",
+      "fact_id": "F12",
+      "question": "Hãy cho biết thủ đô của Nhật Bản.",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0190",
+      "fact_id": "F20",
+      "question": "Hãy cho biết thủ đô của Thái Lan.",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0084",
+      "fact_id": "F16",
+      "question": "Cho hỏi thủ đô của Pháp?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0187",
+      "fact_id": "F17",
+      "question": "Hãy cho biết thủ đô của Đức.",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0326",
+      "fact_id": "F20",
+      "question": "Thủ đô của Thái Lan được gọi là gì?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0233",
+      "fact_id": "F29",
+      "question": "Hãy cho tôi biết lục địa lớn nhất trên thế giới.",
+      "gold_answer": "châu Á",
+      "gold_doc": "F29",
+      "subject_vi": "Thế giới",
+      "relation": "largest_continent",
+      "distractors": [
+        "châu Phi",
+        "châu Bắc Mỹ",
+        "châu Nam Cực"
+      ]
+    },
+    {
+      "qid": "Q0455",
+      "fact_id": "F13",
+      "question": "Có thể cho tôi biết thủ đô của Hàn Quốc không?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0448",
+      "fact_id": "F06",
+      "question": "Có thể cho tôi biết thủ đô của Thụy Sĩ không?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0052",
+      "fact_id": "F18",
+      "question": "Vương quốc Anh có thủ đô là gì?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0479",
+      "fact_id": "F03",
+      "question": "Nhờ bạn giải đáp, thủ đô của Canada?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0445",
+      "fact_id": "F03",
+      "question": "Có thể cho tôi biết thủ đô của Canada không?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0149",
+      "fact_id": "F13",
+      "question": "Bạn có biết thủ đô của Hàn Quốc là gì không?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0396",
+      "fact_id": "F22",
+      "question": "Tôi muốn biết thủ đô của Ý.",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    },
+    {
+      "qid": "Q0117",
+      "fact_id": "F15",
+      "question": "Thủ đô của Việt Nam tên là gì?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0339",
+      "fact_id": "F33",
+      "question": "Đâu là hồ lớn nhất trên thế giới?",
+      "gold_answer": "biển Caspi",
+      "gold_doc": "F33",
+      "subject_vi": "Thế giới",
+      "relation": "largest_lake",
+      "distractors": [
+        "hồ Superior",
+        "hồ Victoria"
+      ]
+    },
+    {
+      "qid": "Q0024",
+      "fact_id": "F24",
+      "question": "Thủ đô của Indonesia là gì?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0036",
+      "fact_id": "F02",
+      "question": "Hoa Kỳ có thủ đô là gì?",
+      "gold_answer": "Washington, D.C.",
+      "gold_doc": "F02",
+      "subject_vi": "Hoa Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ]
+    },
+    {
+      "qid": "Q0361",
+      "fact_id": "F21",
+      "question": "Đâu là thủ đô của Nga?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0099",
+      "fact_id": "F31",
+      "question": "Cho biết hòn đảo lớn nhất trên thế giới?",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0296",
+      "fact_id": "F24",
+      "question": "Xin hỏi, thủ đô của Indonesia là gì ạ?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0186",
+      "fact_id": "F16",
+      "question": "Hãy cho biết thủ đô của Pháp.",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0317",
+      "fact_id": "F11",
+      "question": "Thủ đô của Nam Phi được gọi là gì?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0322",
+      "fact_id": "F16",
+      "question": "Thủ đô của Pháp được gọi là gì?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0425",
+      "fact_id": "F17",
+      "question": "Thủ đô của Đức chính là gì?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0151",
+      "fact_id": "F15",
+      "question": "Bạn có biết thủ đô của Việt Nam là gì không?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0283",
+      "fact_id": "F11",
+      "question": "Xin hỏi, thủ đô của Nam Phi là gì ạ?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0041",
+      "fact_id": "F07",
+      "question": "Ấn Độ có thủ đô là gì?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0194",
+      "fact_id": "F24",
+      "question": "Hãy cho biết thủ đô của Indonesia.",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0064",
+      "fact_id": "F30",
+      "question": "Trên thế giới, quốc gia lớn nhất là gì?",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0275",
+      "fact_id": "F03",
+      "question": "Xin hỏi, thủ đô của Canada là gì ạ?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0236",
+      "fact_id": "F32",
+      "question": "Hãy cho tôi biết rừng mưa lớn nhất trên thế giới.",
+      "gold_answer": "rừng Amazon",
+      "gold_doc": "F32",
+      "subject_vi": "Thế giới",
+      "relation": "largest_rainforest",
+      "distractors": [
+        "rừng Congo",
+        "rừng nhiệt đới Đông Nam Á"
+      ]
+    },
+    {
+      "qid": "Q0374",
+      "fact_id": "F34",
+      "question": "Tôi muốn biết điểm sâu nhất đại dương trên thế giới.",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0023",
+      "fact_id": "F23",
+      "question": "Thủ đô của Tanzania là gì?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0414",
+      "fact_id": "F06",
+      "question": "Thủ đô của Thụy Sĩ chính là gì?",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0136",
+      "fact_id": "F34",
+      "question": "Theo bạn, điểm sâu nhất đại dương trên thế giới là gì?",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0310",
+      "fact_id": "F04",
+      "question": "Thủ đô của Brazil được gọi là gì?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0177",
+      "fact_id": "F07",
+      "question": "Hãy cho biết thủ đô của Ấn Độ.",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0434",
+      "fact_id": "F26",
+      "question": "Có thể nói cho tôi biết sông dài nhất trên thế giới không?",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0184",
+      "fact_id": "F14",
+      "question": "Hãy cho biết thủ đô của Trung Quốc.",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0050",
+      "fact_id": "F16",
+      "question": "Pháp có thủ đô là gì?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0195",
+      "fact_id": "F25",
+      "question": "Bạn có biết đỉnh núi cao nhất trên thế giới là gì không?",
+      "gold_answer": "Everest",
+      "gold_doc": "F25",
+      "subject_vi": "Thế giới",
+      "relation": "highest_mountain",
+      "distractors": [
+        "K2",
+        "Kangchenjunga"
+      ]
+    },
+    {
+      "qid": "Q0481",
+      "fact_id": "F05",
+      "question": "Nhờ bạn giải đáp, thủ đô của Thổ Nhĩ Kỳ?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0491",
+      "fact_id": "F15",
+      "question": "Nhờ bạn giải đáp, thủ đô của Việt Nam?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0173",
+      "fact_id": "F03",
+      "question": "Hãy cho biết thủ đô của Canada.",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0391",
+      "fact_id": "F17",
+      "question": "Tôi muốn biết thủ đô của Đức.",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0111",
+      "fact_id": "F09",
+      "question": "Thủ đô của Kazakhstan tên là gì?",
+      "gold_answer": "Astana",
+      "gold_doc": "F09",
+      "subject_vi": "Kazakhstan",
+      "relation": "capital",
+      "distractors": [
+        "Almaty",
+        "Shymkent"
+      ]
+    },
+    {
+      "qid": "Q0080",
+      "fact_id": "F12",
+      "question": "Cho hỏi thủ đô của Nhật Bản?",
+      "gold_answer": "Tokyo",
+      "gold_doc": "F12",
+      "subject_vi": "Nhật Bản",
+      "relation": "capital",
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ]
+    },
+    {
+      "qid": "Q0465",
+      "fact_id": "F23",
+      "question": "Có thể cho tôi biết thủ đô của Tanzania không?",
+      "gold_answer": "Dodoma",
+      "gold_doc": "F23",
+      "subject_vi": "Tanzania",
+      "relation": "capital",
+      "distractors": [
+        "Dar es Salaam",
+        "Zanzibar"
+      ]
+    },
+    {
+      "qid": "Q0175",
+      "fact_id": "F05",
+      "question": "Hãy cho biết thủ đô của Thổ Nhĩ Kỳ.",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0484",
+      "fact_id": "F08",
+      "question": "Nhờ bạn giải đáp, thủ đô của Myanmar?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0358",
+      "fact_id": "F18",
+      "question": "Đâu là thủ đô của Vương quốc Anh?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0082",
+      "fact_id": "F14",
+      "question": "Cho hỏi thủ đô của Trung Quốc?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0413",
+      "fact_id": "F05",
+      "question": "Thủ đô của Thổ Nhĩ Kỳ chính là gì?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0389",
+      "fact_id": "F15",
+      "question": "Tôi muốn biết thủ đô của Việt Nam.",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0004",
+      "fact_id": "F04",
+      "question": "Thủ đô của Brazil là gì?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0446",
+      "fact_id": "F04",
+      "question": "Có thể cho tôi biết thủ đô của Brazil không?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0415",
+      "fact_id": "F07",
+      "question": "Thủ đô của Ấn Độ chính là gì?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0143",
+      "fact_id": "F07",
+      "question": "Bạn có biết thủ đô của Ấn Độ là gì không?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0302",
+      "fact_id": "F30",
+      "question": "Trên thế giới thì quốc gia lớn nhất là gì?",
+      "gold_answer": "Nga",
+      "gold_doc": "F30",
+      "subject_vi": "Thế giới",
+      "relation": "largest_country",
+      "distractors": [
+        "Canada",
+        "Trung Quốc",
+        "Hoa Kỳ"
+      ]
+    },
+    {
+      "qid": "Q0230",
+      "fact_id": "F26",
+      "question": "Hãy cho tôi biết sông dài nhất trên thế giới.",
+      "gold_answer": "sông Nile",
+      "gold_doc": "F26",
+      "subject_vi": "Thế giới",
+      "relation": "longest_river",
+      "distractors": [
+        "sông Amazon",
+        "sông Dương Tử",
+        "sông Mississippi"
+      ]
+    },
+    {
+      "qid": "Q0113",
+      "fact_id": "F11",
+      "question": "Thủ đô của Nam Phi tên là gì?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0215",
+      "fact_id": "F11",
+      "question": "Nam Phi: thủ đô là gì?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0487",
+      "fact_id": "F11",
+      "question": "Nhờ bạn giải đáp, thủ đô của Nam Phi?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0360",
+      "fact_id": "F20",
+      "question": "Đâu là thủ đô của Thái Lan?",
+      "gold_answer": "Bangkok",
+      "gold_doc": "F20",
+      "subject_vi": "Thái Lan",
+      "relation": "capital",
+      "distractors": [
+        "Chiang Mai",
+        "Phuket"
+      ]
+    },
+    {
+      "qid": "Q0333",
+      "fact_id": "F27",
+      "question": "Đâu là sa mạc nóng lớn nhất trên thế giới?",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0367",
+      "fact_id": "F27",
+      "question": "Tôi muốn biết sa mạc nóng lớn nhất trên thế giới.",
+      "gold_answer": "Sahara",
+      "gold_doc": "F27",
+      "subject_vi": "Thế giới",
+      "relation": "largest_hot_desert",
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Arabian"
+      ]
+    },
+    {
+      "qid": "Q0102",
+      "fact_id": "F34",
+      "question": "Cho biết điểm sâu nhất đại dương trên thế giới?",
+      "gold_answer": "rãnh Mariana",
+      "gold_doc": "F34",
+      "subject_vi": "Thế giới",
+      "relation": "deepest_ocean_point",
+      "distractors": [
+        "rãnh Puerto Rico",
+        "rãnh Java"
+      ]
+    },
+    {
+      "qid": "Q0288",
+      "fact_id": "F16",
+      "question": "Xin hỏi, thủ đô của Pháp là gì ạ?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0014",
+      "fact_id": "F14",
+      "question": "Thủ đô của Trung Quốc là gì?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0309",
+      "fact_id": "F03",
+      "question": "Thủ đô của Canada được gọi là gì?",
+      "gold_answer": "Ottawa",
+      "gold_doc": "F03",
+      "subject_vi": "Canada",
+      "relation": "capital",
+      "distractors": [
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ]
+    },
+    {
+      "qid": "Q0259",
+      "fact_id": "F21",
+      "question": "Theo bạn, thủ đô của Nga là gì?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0120",
+      "fact_id": "F18",
+      "question": "Thủ đô của Vương quốc Anh tên là gì?",
+      "gold_answer": "London",
+      "gold_doc": "F18",
+      "subject_vi": "Vương quốc Anh",
+      "relation": "capital",
+      "distractors": [
+        "Manchester",
+        "Birmingham"
+      ]
+    },
+    {
+      "qid": "Q0112",
+      "fact_id": "F10",
+      "question": "Thủ đô của Nigeria tên là gì?",
+      "gold_answer": "Abuja",
+      "gold_doc": "F10",
+      "subject_vi": "Nigeria",
+      "relation": "capital",
+      "distractors": [
+        "Lagos",
+        "Kano"
+      ]
+    },
+    {
+      "qid": "Q0048",
+      "fact_id": "F14",
+      "question": "Trung Quốc có thủ đô là gì?",
+      "gold_answer": "Bắc Kinh",
+      "gold_doc": "F14",
+      "subject_vi": "Trung Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Thượng Hải",
+        "Quảng Châu",
+        "Thâm Quyến"
+      ]
+    },
+    {
+      "qid": "Q0016",
+      "fact_id": "F16",
+      "question": "Thủ đô của Pháp là gì?",
+      "gold_answer": "Paris",
+      "gold_doc": "F16",
+      "subject_vi": "Pháp",
+      "relation": "capital",
+      "distractors": [
+        "Marseille",
+        "Lyon"
+      ]
+    },
+    {
+      "qid": "Q0017",
+      "fact_id": "F17",
+      "question": "Thủ đô của Đức là gì?",
+      "gold_answer": "Berlin",
+      "gold_doc": "F17",
+      "subject_vi": "Đức",
+      "relation": "capital",
+      "distractors": [
+        "München",
+        "Hamburg",
+        "Frankfurt"
+      ]
+    },
+    {
+      "qid": "Q0217",
+      "fact_id": "F13",
+      "question": "Hàn Quốc: thủ đô là gì?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0303",
+      "fact_id": "F31",
+      "question": "Trên thế giới thì hòn đảo lớn nhất là gì?",
+      "gold_answer": "Greenland",
+      "gold_doc": "F31",
+      "subject_vi": "Thế giới",
+      "relation": "largest_island",
+      "distractors": [
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
+      ]
+    },
+    {
+      "qid": "Q0045",
+      "fact_id": "F11",
+      "question": "Nam Phi có thủ đô là gì?",
+      "gold_answer": "Pretoria",
+      "gold_doc": "F11",
+      "subject_vi": "Nam Phi",
+      "relation": "capital",
+      "distractors": [
+        "Johannesburg",
+        "Cape Town",
+        "Durban"
+      ]
+    },
+    {
+      "qid": "Q0280",
+      "fact_id": "F08",
+      "question": "Xin hỏi, thủ đô của Myanmar là gì ạ?",
+      "gold_answer": "Naypyidaw",
+      "gold_doc": "F08",
+      "subject_vi": "Myanmar",
+      "relation": "capital",
+      "distractors": [
+        "Yangon",
+        "Mandalay"
+      ]
+    },
+    {
+      "qid": "Q0457",
+      "fact_id": "F15",
+      "question": "Có thể cho tôi biết thủ đô của Việt Nam không?",
+      "gold_answer": "Hà Nội",
+      "gold_doc": "F15",
+      "subject_vi": "Việt Nam",
+      "relation": "capital",
+      "distractors": [
+        "TP. Hồ Chí Minh",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "qid": "Q0497",
+      "fact_id": "F21",
+      "question": "Nhờ bạn giải đáp, thủ đô của Nga?",
+      "gold_answer": "Moscow",
+      "gold_doc": "F21",
+      "subject_vi": "Nga",
+      "relation": "capital",
+      "distractors": [
+        "Saint Petersburg",
+        "Novosibirsk"
+      ]
+    },
+    {
+      "qid": "Q0347",
+      "fact_id": "F07",
+      "question": "Đâu là thủ đô của Ấn Độ?",
+      "gold_answer": "New Delhi",
+      "gold_doc": "F07",
+      "subject_vi": "Ấn Độ",
+      "relation": "capital",
+      "distractors": [
+        "Mumbai",
+        "Bengaluru",
+        "Kolkata"
+      ]
+    },
+    {
+      "qid": "Q0053",
+      "fact_id": "F19",
+      "question": "Ai Cập có thủ đô là gì?",
+      "gold_answer": "Cairo",
+      "gold_doc": "F19",
+      "subject_vi": "Ai Cập",
+      "relation": "capital",
+      "distractors": [
+        "Alexandria",
+        "Giza"
+      ]
+    },
+    {
+      "qid": "Q0378",
+      "fact_id": "F04",
+      "question": "Tôi muốn biết thủ đô của Brazil.",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0072",
+      "fact_id": "F04",
+      "question": "Cho hỏi thủ đô của Brazil?",
+      "gold_answer": "Brasília",
+      "gold_doc": "F04",
+      "subject_vi": "Brazil",
+      "relation": "capital",
+      "distractors": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ]
+    },
+    {
+      "qid": "Q0115",
+      "fact_id": "F13",
+      "question": "Thủ đô của Hàn Quốc tên là gì?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0126",
+      "fact_id": "F24",
+      "question": "Thủ đô của Indonesia tên là gì?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0141",
+      "fact_id": "F05",
+      "question": "Bạn có biết thủ đô của Thổ Nhĩ Kỳ là gì không?",
+      "gold_answer": "Ankara",
+      "gold_doc": "F05",
+      "subject_vi": "Thổ Nhĩ Kỳ",
+      "relation": "capital",
+      "distractors": [
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ]
+    },
+    {
+      "qid": "Q0380",
+      "fact_id": "F06",
+      "question": "Tôi muốn biết thủ đô của Thụy Sĩ.",
+      "gold_answer": "Bern",
+      "gold_doc": "F06",
+      "subject_vi": "Thụy Sĩ",
+      "relation": "capital",
+      "distractors": [
+        "Zürich",
+        "Geneva",
+        "Basel"
+      ]
+    },
+    {
+      "qid": "Q0013",
+      "fact_id": "F13",
+      "question": "Thủ đô của Hàn Quốc là gì?",
+      "gold_answer": "Seoul",
+      "gold_doc": "F13",
+      "subject_vi": "Hàn Quốc",
+      "relation": "capital",
+      "distractors": [
+        "Busan",
+        "Incheon"
+      ]
+    },
+    {
+      "qid": "Q0058",
+      "fact_id": "F24",
+      "question": "Indonesia có thủ đô là gì?",
+      "gold_answer": "Jakarta",
+      "gold_doc": "F24",
+      "subject_vi": "Indonesia",
+      "relation": "capital",
+      "distractors": [
+        "Surabaya",
+        "Bandung"
+      ]
+    },
+    {
+      "qid": "Q0328",
+      "fact_id": "F22",
+      "question": "Thủ đô của Ý được gọi là gì?",
+      "gold_answer": "Rome",
+      "gold_doc": "F22",
+      "subject_vi": "Ý",
+      "relation": "capital",
+      "distractors": [
+        "Milan",
+        "Naples"
+      ]
+    }
+  ]
+}
