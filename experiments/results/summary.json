@@ -1,0 +1,177 @@
+{
+  "ga_weights": [
+    1.5986,
+    0.0625,
+    0.6876,
+    0.558
+  ],
+  "ga_fitness": 1.1991150442477876,
+  "ga_history": [
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991,
+    1.1991
+  ],
+  "configs": {
+    "native": {
+      "label": "原生大模型(无检索)",
+      "hallucination_rate": 39.12,
+      "answer_accuracy": 60.88,
+      "recall_at5": 0.0,
+      "avg_expanded": 0.0,
+      "avg_latency_ms": 0.0007,
+      "search_success": 0.0,
+      "n": 340
+    },
+    "mono_rag": {
+      "label": "普通单语RAG",
+      "hallucination_rate": 52.94,
+      "answer_accuracy": 47.06,
+      "recall_at5": 99.41,
+      "avg_expanded": 0.0,
+      "avg_latency_ms": 18.0367,
+      "search_success": 0.0,
+      "n": 340
+    },
+    "csc_rag": {
+      "label": "CSC-RAG(无搜索/校准)",
+      "hallucination_rate": 0.0,
+      "answer_accuracy": 100.0,
+      "recall_at5": 99.41,
+      "avg_expanded": 0.0,
+      "avg_latency_ms": 51.404,
+      "search_success": 0.0,
+      "n": 340
+    },
+    "sc_bfs": {
+      "label": "SC-RAG/BFS",
+      "hallucination_rate": 0.0,
+      "answer_accuracy": 100.0,
+      "recall_at5": 99.41,
+      "avg_expanded": 3.318,
+      "avg_latency_ms": 49.5726,
+      "search_success": 99.41,
+      "n": 340
+    },
+    "sc_astar": {
+      "label": "SC-RAG/A*(手工权重)",
+      "hallucination_rate": 0.0,
+      "answer_accuracy": 100.0,
+      "recall_at5": 99.41,
+      "avg_expanded": 2.006,
+      "avg_latency_ms": 52.6906,
+      "search_success": 99.41,
+      "n": 340
+    },
+    "sc_astar_ga": {
+      "label": "SC-RAG/A*-GA",
+      "hallucination_rate": 0.0,
+      "answer_accuracy": 100.0,
+      "recall_at5": 99.41,
+      "avg_expanded": 2.006,
+      "avg_latency_ms": 48.5002,
+      "search_success": 99.41,
+      "n": 340
+    },
+    "sc_mcts": {
+      "label": "SC-RAG/MCTS",
+      "hallucination_rate": 0.0,
+      "answer_accuracy": 100.0,
+      "recall_at5": 99.41,
+      "avg_expanded": 5.85,
+      "avg_latency_ms": 53.2069,
+      "search_success": 99.41,
+      "n": 340
+    }
+  },
+  "ablations": {
+    "full": {
+      "label": "完整 SC-RAG",
+      "hallucination_rate": 0.0,
+      "answer_accuracy": 100.0,
+      "recall_at5": 99.41,
+      "avg_expanded": 2.006,
+      "avg_latency_ms": 49.5834,
+      "search_success": 99.41,
+      "n": 340
+    },
+    "no_calib": {
+      "label": "去除特征校准",
+      "hallucination_rate": 0.0,
+      "answer_accuracy": 100.0,
+      "recall_at5": 99.41,
+      "avg_expanded": 2.006,
+      "avg_latency_ms": 46.7437,
+      "search_success": 99.41,
+      "n": 340
+    },
+    "no_rerank": {
+      "label": "去除对比重排",
+      "hallucination_rate": 0.0,
+      "answer_accuracy": 100.0,
+      "recall_at5": 99.41,
+      "avg_expanded": 2.938,
+      "avg_latency_ms": 47.2901,
+      "search_success": 88.24,
+      "n": 340
+    },
+    "no_search": {
+      "label": "去除路径搜索",
+      "hallucination_rate": 0.0,
+      "answer_accuracy": 100.0,
+      "recall_at5": 99.41,
+      "avg_expanded": 0.0,
+      "avg_latency_ms": 49.6539,
+      "search_success": 0.0,
+      "n": 340
+    },
+    "no_verifier": {
+      "label": "去除事实校验",
+      "hallucination_rate": 0.59,
+      "answer_accuracy": 99.41,
+      "recall_at5": 99.41,
+      "avg_expanded": 2.006,
+      "avg_latency_ms": 14.8571,
+      "search_success": 99.41,
+      "n": 340
+    },
+    "no_fusion": {
+      "label": "去除证据融合",
+      "hallucination_rate": 0.0,
+      "answer_accuracy": 100.0,
+      "recall_at5": 99.41,
+      "avg_expanded": 2.006,
+      "avg_latency_ms": 47.3636,
+      "search_success": 99.41,
+      "n": 340
+    }
+  },
+  "per_relation": {
+    "capital": {
+      "n": 247,
+      "accuracy": 100.0,
+      "avg_expanded": 2.008
+    },
+    "geo_extreme": {
+      "n": 93,
+      "accuracy": 100.0,
+      "avg_expanded": 2.0
+    }
+  }
+}
